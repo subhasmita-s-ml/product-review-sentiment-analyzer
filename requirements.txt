@@ -1,0 +1,5 @@
+import sklearn, joblib, streamlit, pandas
+print("scikit-learn==" + sklearn.__version__)
+print("joblib==" + joblib.__version__)
+print("streamlit==" + streamlit.__version__)
+print("pandas==" + pandas.__version__)
