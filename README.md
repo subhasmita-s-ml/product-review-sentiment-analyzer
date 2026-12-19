@@ -4,7 +4,7 @@ Categorises product reviews as positive, neutral and negative and identifies
 the key issues raised by customers who express dissatisfaction. Developed
 using Python, scikit-learn and Streamlit.
 
-[Live demo] (to be added following deployment)
+[Live demo](https://review-mood-meter.streamlit.app)
 
 # Screenshot
 
